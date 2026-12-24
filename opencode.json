@@ -5,7 +5,7 @@
     "AGENTS.md"
   ],
   "default_agent": "swarm-orchestrator",
-  "model": "alibaba-token-plan/qwen3.8-max",
+  "model": "alibaba-token-plan/qwen4-max",
   "small_model": "alibaba-token-plan/qwen3.8-flash",
   "permission": {
     "websearch": "allow",
